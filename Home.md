@@ -6,7 +6,7 @@ Reads one or more .las files and integrate them if they are in different files a
 
     pytie.fill_gaps(DT, RHOB)
 
-Fills gaps in the depth index in the DT and/or RHOB logs.
+Fills gaps in the depth index for the DT and/or RHOB logs.
 
     pytie.fill_log(N_files, las_files, DT,RHOB)
 
