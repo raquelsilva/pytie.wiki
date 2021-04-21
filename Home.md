@@ -2,7 +2,7 @@ PyTie has 26 functions. Below you find a list of the functions and a short descr
 
     pytie.int_data
 
-Reads one or more .las files and integrates them if they are in different files and/or columns. It is necessary to check if the description of your log is unique in the file. Otherwise, it is necessary to add some information to make it unique. In the las_file parameter add your file(s). In the N-files, attribute a number of files imported. DT_id is the name used to identify the sonic log. RHOB_id is the name used to identify the density log. Depth_id is the name used to identify the depth index.
+Reads one or more .las files and integrates them if they are in different files and/or columns. 
 
     pytie.fill_gaps
 
